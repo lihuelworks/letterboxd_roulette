@@ -55,16 +55,16 @@ python watchlist_scraper.py YOUR_USERNAME --download
 
 ### Example
 
-If your Letterboxd username is "cheyerba":
+If your Letterboxd username is "johnsmith":
 ```powershell
-python watchlist_scraper.py cheyerba
+python watchlist_scraper.py johnsmith
 ```
 
 You'll see something like:
 ```
-📽️  Letterboxd user: cheyerba
+📽️  Letterboxd user: johnsmith
 📥 Downloading watchlist...
-✅ Saved 49 movies to: cheyerba_watchlist.json
+✅ Saved 42 movies to: johnsmith_watchlist.json
 🎬 Random movie from watchlist:
    Title: The Matrix (1999)
    URL: https://letterboxd.com/film/the-matrix/
@@ -123,16 +123,16 @@ python watchlist_scraper.py TU_USUARIO --download
 
 ### Ejemplo
 
-Si tu usuario de Letterboxd es "cheyerba":
+Si tu usuario de Letterboxd es "juanperez":
 ```powershell
-python watchlist_scraper.py cheyerba
+python watchlist_scraper.py juanperez
 ```
 
 Vas a ver algo como esto:
 ```
-📽️  Letterboxd user: cheyerba
+📽️  Letterboxd user: juanperez
 📥 Downloading watchlist...
-✅ Saved 49 movies to: cheyerba_watchlist.json
+✅ Saved 42 movies to: juanperez_watchlist.json
 🎬 Random movie from watchlist:
    Title: The Matrix (1999)
    URL: https://letterboxd.com/film/the-matrix/
@@ -191,8 +191,8 @@ The script saves a JSON file named `{username}_watchlist.json` with structure:
 
 ```json
 {
-  "username": "cheyerba",
-  "count": 49,
+  "username": "yourname",
+  "count": 42,
   "movies": [
     {
       "title": "The Matrix",
